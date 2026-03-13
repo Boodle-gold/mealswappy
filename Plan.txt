@@ -1,0 +1,22 @@
+I am creating a system to replace the meal swap system currently in place at Princeton.
+
+The basics are that students will be able to trade meals with each other
+There are 12 eating clubs, and students will be able to trade meals with other students at 
+Different eating clubs. The current system works by letting a student search up another student 
+and invite them to a meal exchange, at which point you can choose what location you are dining at. 
+If a student is not part of an eating club they are on the dining plan and can exchange 
+meals from eating club to dining hall. 
+
+Required features: 
+Accounts that are only creatable if you have a valid student id (princeton.edu email, or PUID) 
+a verification email will be sent to that student id to confirm that the account is valid with a 
+code of some kind. 
+
+A server should have all of the students and currently open meal swaps. A meal swap is complete
+when both students have dined at both locations. 
+
+There are two types of clients to this as well: 
+1. A scanner, this just scans the QR code of the meal swap and marks it as valid and compelete
+2. A normal student who has open meal exchanges
+
+Both of theses should be implemented on a mobile freindly webpage. (Mobile first)
